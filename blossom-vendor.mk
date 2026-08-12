@@ -269,25 +269,17 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.pq@2.6 \
     com.fingerprints.extension@1.0 \
     gc_gc02m10_ii_IdxMgr \
-    gc_gc02m10_ii_tuning \
     gc_gc02m1_ii_IdxMgr \
-    gc_gc02m1_ii_tuning \
     gc_gc02m1_india_ii_IdxMgr \
     gc_gc02m1_india_ii_tuning \
     gc_gc5035_i_IdxMgr \
     gc_gc5035_i_tuning \
     gc_gc5035_ii_IdxMgr \
-    gc_gc5035_ii_tuning \
     gc_gc5035_iii_IdxMgr \
-    gc_gc5035_iii_tuning \
     gc_gc5035_iiii_IdxMgr \
-    gc_gc5035_iiii_tuning \
     gc_gc5035_india_i_IdxMgr \
-    gc_gc5035_india_i_tuning \
     gc_gc5035_india_ii_IdxMgr \
-    gc_gc5035_india_ii_tuning \
     gc_gc5035_india_iii_IdxMgr \
-    gc_gc5035_india_iii_tuning \
     android.hardware.camera.provider@2.6-impl-mediatek \
     android.hardware.gnss@2.1-impl-mediatek \
     audio.primary.mt6765 \
@@ -304,41 +296,25 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.mtkcodecservice@1.1-impl \
     vendor.mediatek.hardware.videotelephony@1.0-impl \
     hynix_hi1337_i_IdxMgr \
-    hynix_hi1337_i_tuning \
     hynix_hi1337_ii_IdxMgr \
-    hynix_hi1337_ii_tuning \
     hynix_hi1337_iii_IdxMgr \
-    hynix_hi1337_iii_tuning \
     hynix_hi1337_iiii_IdxMgr \
     hynix_hi1337_iiii_tuning \
     hynix_hi1337_india_i_IdxMgr \
-    hynix_hi1337_india_i_tuning \
     hynix_hi1337_india_ii_IdxMgr \
-    hynix_hi1337_india_ii_tuning \
     hynix_hi1337_india_iii_IdxMgr \
-    hynix_hi1337_india_iii_tuning \
     hynix_hi1337_india_iiii_IdxMgr \
-    hynix_hi1337_india_iiii_tuning \
     hynix_hi259_i_IdxMgr \
-    hynix_hi259_i_tuning \
     hynix_hi259_ii_IdxMgr \
-    hynix_hi259_ii_tuning \
     hynix_hi259_iii_IdxMgr \
-    hynix_hi259_iii_tuning \
     hynix_hi259_india_i_IdxMgr \
-    hynix_hi259_india_i_tuning \
     hynix_hi259_india_ii_IdxMgr \
-    hynix_hi259_india_ii_tuning \
     hynix_hi259_iv_IdxMgr \
-    hynix_hi259_iv_tuning \
     hynix_hi556_i_IdxMgr \
     hynix_hi556_i_tuning \
     hynix_hi556_ii_IdxMgr \
-    hynix_hi556_ii_tuning \
     hynix_hi556_india_i_IdxMgr \
-    hynix_hi556_india_i_tuning \
     hynix_hi556_india_ii_IdxMgr \
-    hynix_hi556_india_ii_tuning \
     lbs_hidl_service-impl \
     lib3a.ae.core \
     lib3a.ae \
@@ -597,21 +573,13 @@ PRODUCT_PACKAGES += \
     ov_ov02b10_india_iv_IdxMgr \
     ov_ov02b10_india_iv_tuning \
     ov_ov02b10_iv_IdxMgr \
-    ov_ov02b10_iv_tuning \
     ov_ov02b_i_IdxMgr \
-    ov_ov02b_i_tuning \
     ov_ov02b_ii_IdxMgr \
-    ov_ov02b_ii_tuning \
     ov_ov02b_iii_IdxMgr \
-    ov_ov02b_iii_tuning \
     ov_ov02b_iiii_IdxMgr \
-    ov_ov02b_iiii_tuning \
     ov_ov02b_india_i_IdxMgr \
-    ov_ov02b_india_i_tuning \
     ov_ov02b_india_v_IdxMgr \
-    ov_ov02b_india_v_tuning \
     ov_ov02b_v_IdxMgr \
-    ov_ov02b_v_tuning \
     vendor.mediatek.hardware.camera.atms@1.0 \
     vendor.mediatek.hardware.camera.bgservice@1.0 \
     vendor.mediatek.hardware.camera.bgservice@1.1 \
